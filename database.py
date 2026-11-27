@@ -107,7 +107,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Cesto in filo": {
         "part_type": "SALES PART",
