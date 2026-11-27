@@ -119,7 +119,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Chiusura": {
         "part_type": "SALES PART",
@@ -145,7 +145,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Compensazione": {
         "part_type": "SALES PART",
@@ -155,7 +155,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Coprimontante": {
         "part_type": "SALES PART",
@@ -172,7 +172,7 @@ SALES_PART_ARTICOLI = {
             "PER MONTANTE L100/120": ("XML100/120", "XML100/120")
         },
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Copripiede": {
         "part_type": "SALES PART",
@@ -186,7 +186,7 @@ SALES_PART_ARTICOLI = {
             "PER PIEDE H150": ("XPH150", "XPH150"),
         },
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Coprischienale": {
         "part_type": "SALES PART",
@@ -196,7 +196,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Corrente": {
         "part_type": "SALES PART",
@@ -211,7 +211,7 @@ SALES_PART_ARTICOLI = {
             "A SEGGIOLA": ("SEG", "A SEGGIOLA")
         },
         "disabled_dims": ["Ø", "P"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Diagonale": {
         "part_type": "SALES PART",
@@ -221,7 +221,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø", "P"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Distanziale": {
         "part_type": "SALES PART",
@@ -231,7 +231,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Divisorio": {
         "part_type": "SALES PART",
@@ -244,7 +244,7 @@ SALES_PART_ARTICOLI = {
             "IN FILO": ("FIL", "IN FILO")
         },
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Fiancata laterale": {
         "part_type": "SALES PART",
@@ -254,7 +254,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø", "P"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Filo": {
         "part_type": "SALES PART",
@@ -264,7 +264,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["P", "H"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Frontalino": {
         "part_type": "SALES PART",
@@ -277,7 +277,7 @@ SALES_PART_ARTICOLI = {
             "IN FILO": ("FIL", "IN FILO")
         },
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Frontale": {
         "part_type": "SALES PART",
@@ -290,7 +290,7 @@ SALES_PART_ARTICOLI = {
             "IN FILO": ("FIL", "IN FILO")
         },
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Gancio": {
         "part_type": "SALES PART",
@@ -300,7 +300,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Mensola": {
         "part_type": "SALES PART",
@@ -310,7 +310,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø", "L"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Montante": {
         "part_type": "SALES PART",
@@ -347,7 +347,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø", "P"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Pannello di rivestimento": {
         "part_type": "SALES PART",
@@ -381,7 +381,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø", "P"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Pedana di base": {
         "part_type": "SALES PART",
@@ -391,7 +391,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Piastra di fissaggio": {
         "part_type": "SALES PART",
@@ -401,7 +401,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Piede di base": {
         "part_type": "SALES PART",
@@ -415,7 +415,7 @@ SALES_PART_ARTICOLI = {
             "H150": ("H150", "H150")
         },
         "disabled_dims": ["Ø", "P", "H"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Profilo": {
         "part_type": "SALES PART",
@@ -428,7 +428,7 @@ SALES_PART_ARTICOLI = {
             "A U": ("U", "U")
         },
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Protezione": {
         "part_type": "SALES PART",
@@ -438,7 +438,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Rinforzo": {
         "part_type": "SALES PART",
@@ -448,7 +448,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Ripiano": {
         "part_type": "SALES PART",
@@ -480,7 +480,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Staffa": {
         "part_type": "SALES PART",
@@ -490,7 +490,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Tamponamento": {
         "part_type": "SALES PART",
@@ -500,7 +500,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Tappo": {
         "part_type": "SALES PART",
@@ -510,7 +510,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Traversino": {
         "part_type": "SALES PART",
@@ -520,7 +520,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Tubolare": {
         "part_type": "SALES PART",
@@ -533,7 +533,7 @@ SALES_PART_ARTICOLI = {
             "SEZIONE RETTANGOLARE": ("SEZ RET", "SEZIONE RETTANGOLARE")
         },
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Vasca": {
         "part_type": "SALES PART",
@@ -543,7 +543,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Zoccolatura": {
         "part_type": "SALES PART",
@@ -553,7 +553,7 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     }
 }
 # ==============================================================================
@@ -568,7 +568,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Banco espositore": {
         "part_type": "PACKAGE PART",
@@ -578,7 +578,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Cancelletto": {
         "part_type": "PACKAGE PART",
@@ -588,7 +588,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Cassa pagamento automatico": {
         "part_type": "PACKAGE PART",
@@ -598,7 +598,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Cassetto estraibile": {
         "part_type": "PACKAGE PART",
@@ -608,7 +608,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Cassettiera": {
         "part_type": "PACKAGE PART",
@@ -618,7 +618,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Controventatura": {
         "part_type": "PACKAGE PART",
@@ -645,7 +645,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Espositore a gradoni": {
         "part_type": "PACKAGE PART",
@@ -655,7 +655,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Espositore riviste": {
         "part_type": "PACKAGE PART",
@@ -665,7 +665,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
      "Mobile retrocassa": {
         "part_type": "PACKAGE PART",
@@ -714,7 +714,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": [],
-        "pills_config": {}
+        "pills_config": []
     },
     "Totem": {
         "part_type": "PACKAGE PART",
@@ -724,7 +724,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": False,
         "tipologie_config": {},
         "disabled_dims": ["Ø"],
-        "pills_config": {}
+        "pills_config": []
     },
     "Vetrina": {
         "part_type": "PACKAGE PART",
