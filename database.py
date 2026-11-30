@@ -253,6 +253,20 @@ SALES_PART_ARTICOLI = {
         "disabled_dims": [],
         "pills_config": []
     },
+    "Fascia": {
+        "part_type": "SALES PART",
+        "output_tech": "FASCIA",
+        "output_comm": "FASCIA",
+        "ha_finitura": True,
+        "ha_tipologia": True,
+        "tipologie_config": {
+            "PER BANCO COMPONIBILE": ("X BANC COMP)
+        },
+        "disabled_dims": ["Ø"],
+        "pills_config": [
+            ("Con scasso", 1)
+        ]
+    },
     "Fiancata laterale": {
         "part_type": "SALES PART",
         "output_tech": "FIANC",
