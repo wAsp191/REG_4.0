@@ -260,7 +260,8 @@ SALES_PART_ARTICOLI = {
         "ha_finitura": True,
         "ha_tipologia": True,
         "tipologie_config": {
-            "PER BANCO COMPONIBILE": ("X BANC COMP", "PER BACNCO COMPONIBILE")
+            "PER BANCO COMPONIBILE": ("X BANC COMP", "PER BACNCO COMPONIBILE"),
+            "PER BASE MOBILE": ("X BAS MOB", "PER BASE MOBILE")
         },
         "disabled_dims": ["Ø"],
         "pills_config": [
@@ -595,6 +596,16 @@ PACKAGE_PART_SPECIFICI = {
         "part_type": "PACKAGE PART",
         "output_tech": "AVCASSA",
         "output_comm": "AVANCASSA",
+        "ha_finitura": True,
+        "ha_tipologia": False,
+        "tipologie_config": {},
+        "disabled_dims": ["Ø"],
+        "pills_config": []
+    },
+    "Banco componibile": {
+        "part_type": "PACKAGE PART",
+        "output_tech": "BANCO COMP",
+        "output_comm": "BANCO COMPONIBILE",
         "ha_finitura": True,
         "ha_tipologia": False,
         "tipologie_config": {},
