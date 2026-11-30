@@ -636,7 +636,8 @@ PACKAGE_PART_SPECIFICI = {
         "disabled_dims": ["Ø"],
         "pills_config": [
             ("Numero luci (+)", 1),
-            ("Numero carrelli (+)", 2)
+            ("Numero carrelli (+)", 2),
+            ("Con viteria", 51)
             ]
     },
     "Cancelletto": {
