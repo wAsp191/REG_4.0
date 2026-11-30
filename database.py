@@ -142,7 +142,7 @@ SALES_PART_ARTICOLI = {
         "output_tech": "CIEL",
         "output_comm": "CIELINO",
         "ha_finitura": True,
-        "ha_tipologia": False,
+        "ha_tipologia": True,
         "tipologie_config": {
             "DRITTO": ("DRT", "DRITTO"),
             "PER VETRINA": ("X VTR", "PER VETRINA")
