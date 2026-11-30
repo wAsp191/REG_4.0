@@ -260,7 +260,7 @@ SALES_PART_ARTICOLI = {
         "ha_finitura": True,
         "ha_tipologia": True,
         "tipologie_config": {
-            "PER BANCO COMPONIBILE": ("X BANC COMP", "PER BACNCO COMPONIBILE"))
+            "PER BANCO COMPONIBILE": ("X BANC COMP", "PER BACNCO COMPONIBILE")
         },
         "disabled_dims": ["Ø"],
         "pills_config": [
