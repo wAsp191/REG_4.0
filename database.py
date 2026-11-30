@@ -630,7 +630,7 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": True,
         "tipologie_config": {
             "MOBILE": ("MOB", "MOBILE"),
-            "FISSA MONOFRONTE": ("FISS MONO-FRONT", "FISSA MONOFRONTE),
+            "FISSA MONOFRONTE": ("FISS MONO-FRONT", "FISSA MONOFRONTE"),
             "FISSA BIFRONTE": ("FISS BI-FRONT", "FISSA BIFRONTE")
         },
         "disabled_dims": ["Ø"],
