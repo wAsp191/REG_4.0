@@ -263,6 +263,16 @@ SALES_PART_ARTICOLI = {
         "disabled_dims": ["Ø", "P"],
         "pills_config": []
     },
+    "Fianco": {
+        "part_type": "SALES PART",
+        "output_tech": "FIANC",
+        "output_comm": "FIANCO",
+        "ha_finitura": True,
+        "ha_tipologia": False,
+        "tipologie_config": {},
+        "disabled_dims": ["Ø"],
+        "pills_config": []
+    },
     "Filo": {
         "part_type": "SALES PART",
         "output_tech": "FIL",
