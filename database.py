@@ -630,13 +630,13 @@ PACKAGE_PART_SPECIFICI = {
         "ha_tipologia": True,
         "tipologie_config": {
             "MOBILE": ("MOB", "MOBILE"),
-            "FISSA MONOFRONTE": ("FISS MONO-FRONT", "FISSA MONOFRONTE"),
-            "FISSA BIFRONTE": ("FISS BI-FRONT", "FISSA BIFRONTE")
+            "FISSA MONOFRONTE": ("FISS MONOFRONT", "FISSA MONOFRONTE"),
+            "FISSA BIFRONTE": ("FISS BIFRONT", "FISSA BIFRONTE")
         },
         "disabled_dims": ["Ø"],
         "pills_config": [
             ("Numero luci (+)", 1),
-            ("Numero carrelli (+), 2)
+            ("Numero carrelli (+)", 2)
             ]
     },
     "Cancelletto": {
