@@ -622,6 +622,23 @@ PACKAGE_PART_SPECIFICI = {
         "disabled_dims": ["Ø"],
         "pills_config": []
     },
+    "Base": {
+        "part_type": "PACKAGE PART",
+        "output_tech": "BASE",
+        "output_comm": "BASE",
+        "ha_finitura": True,
+        "ha_tipologia": True,
+        "tipologie_config": {
+            "MOBILE": ("MOB", "MOBILE"),
+            "FISSA MONOFRONTE": ("FISS MONO-FRONT", "FISSA MONOFRONTE),
+            "FISSA BIFRONTE": ("FISS BI-FRONT", "FISSA BIFRONTE")
+        },
+        "disabled_dims": ["Ø"],
+        "pills_config": [
+            ("Numero luci (+)", 1),
+            ("Numero carrelli (+), 2)
+            ]
+    },
     "Cancelletto": {
         "part_type": "PACKAGE PART",
         "output_tech": "CANC",
@@ -889,6 +906,22 @@ SUB_OPTIONS_CONFIG = {
         "Serie SS": ("VPA SS", "VPA SS"),
         "Serie M": ("VPA M", "VPA M"),
         "Serie L": ("VPA L", "VPA L")
+    },
+    "Numero luci (+)": {
+        "1": ("1L", "1 LUCE"),
+        "2": ("2L", "2 LUCI"),
+        "3": ("3L", "3 LUCI"),
+        "4": ("4L", "4 LUCI"),
+        "5": ("5L", "5 LUCI"),
+        "6": ("6L", "6 LUCI")
+    },
+    "Numero carrelli (+)": {
+        "1": ("1C", "1 CARRELLO"),
+        "2": ("2C", "2 CARRELLI"),
+        "3": ("3C", "3 CARRELLI"),
+        "4": ("4C", "4 CARRELLI"),
+        "5": ("5C", "5 CARRELLI"),
+        "6": ("6C", "6 CARRELLI")
     },
     "Con distanziale (+)": {
         "L100": ("S100", "S100"),
