@@ -143,7 +143,10 @@ SALES_PART_ARTICOLI = {
         "output_comm": "CIELINO",
         "ha_finitura": True,
         "ha_tipologia": False,
-        "tipologie_config": {},
+        "tipologie_config": {
+            "DRITTO": ("DRT", "DRITTO"),
+            "PER VETRINA": ("X VTR", "PER VETRINA")
+        },
         "disabled_dims": ["Ø"],
         "pills_config": []
     },
