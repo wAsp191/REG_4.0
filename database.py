@@ -148,7 +148,11 @@ SALES_PART_ARTICOLI = {
             "PER VETRINA": ("X VTR", "PER VETRINA")
         },
         "disabled_dims": ["Ø"],
-        "pills_config": []
+        "pills_config": [
+            ("Con viteria", 52),
+            ("Stondato", 1),
+            ("Con illuminazione", 51)
+        ]
     },
     "Compensazione": {
         "part_type": "SALES PART",
