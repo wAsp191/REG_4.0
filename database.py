@@ -452,7 +452,7 @@ SALES_PART_ARTICOLI = {
         "disabled_dims": ["Ø", "P", "H"],
         "pills_config": []
     },
-    "Profilo": {
+    "Profilo/Angolare": {
         "part_type": "SALES PART",
         "output_tech": "PROF",
         "output_comm": "PROFILO",
@@ -460,7 +460,8 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": True,
         "tipologie_config": {
             "A L": ("L", "L"),
-            "A U": ("U", "U")
+            "A U": ("U", "U"),
+            "A J": ("J", "J")
         },
         "disabled_dims": [],
         "pills_config": []
