@@ -464,7 +464,9 @@ SALES_PART_ARTICOLI = {
             "A J": ("J", "J")
         },
         "disabled_dims": [],
-        "pills_config": []
+        "pills_config": [
+            ("Per tamponamento", 51)
+        ]
     },
     "Protezione": {
         "part_type": "SALES PART",
@@ -882,6 +884,7 @@ DATABASE_PILLS = {
     "Per ripiano di base": ("X RIP BAS", "PER RIPIANO DI BASE"),
     "Per ripiano in legno": ("X RIP LEGNO", "PER RIPIANO IN LEGNO"),
     "Per ripiano in vetro": ("X RIP VETR", "PER RIPIANO IN VETRO"),
+    "Per tamponamento": ("X TAMP", "PER TAMPONAMENTO"),
     "Piegato": ("PIEG", "PIEGATO"),
     "Piegata": ("PIEG", "PIEGATA"),
     "Portante": ("PORT", "PORTANTE"),
