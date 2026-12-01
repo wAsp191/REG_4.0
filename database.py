@@ -396,7 +396,7 @@ SALES_PART_ARTICOLI = {
             ("Antisgancio", 6),
             ("Attacco montante", 5),
             ("Con componente saldato", 7),
-            ("Con viteria", 9),
+            ("Con viteria", 51),
             ("Forato", 4),
             ("Liscio", 3),
             ("Orientamento Destro / Sinistro (+)", 1),
