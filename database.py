@@ -387,7 +387,10 @@ SALES_PART_ARTICOLI = {
         "output_comm": "PANNELLO RIVESTIMENTO",
         "ha_finitura": True,
         "ha_tipologia": True,
-        "tipologie_config": {},
+        "tipologie_config": {
+            "AVANZATO": ("AV", "AVANZATO"),
+            "POSTERIORE": ("POST", "POSTERIORE")
+        },
         "disabled_dims": ["P", "Ø"],
         "pills_config": [
             ("Antisgancio", 6),
