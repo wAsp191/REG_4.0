@@ -284,7 +284,8 @@ SALES_PART_ARTICOLI = {
             ("Orientamento Destro / Sinistro (+)", 1),
             ("Per testata scatolata", 51),
             ("Con omega di rinforzo", 52),
-            ("Compatibilità piede di base (+)", 2)
+            ("Compatibilità piede di base (+)", 2),
+            ("Con viteria", 52)
         ]
     },
     "Fianco": {
