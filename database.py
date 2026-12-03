@@ -276,7 +276,8 @@ SALES_PART_ARTICOLI = {
         "ha_tipologia": True,
         "tipologie_config": {
             "ESTERNA": ("EST", "ESTERNA"),
-            "INTERNA": ("INT", "INTERNA")
+            "INTERNA": ("INT", "INTERNA"),
+            "SCATOLATA": ("SCAT", "SCATOLATA")
         },
         "disabled_dims": ["Ø", "P"],
         "pills_config": [
