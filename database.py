@@ -282,7 +282,8 @@ SALES_PART_ARTICOLI = {
         "disabled_dims": ["Ø", "P"],
         "pills_config": [
             ("Orientamento Destro / Sinistro (+)", 1),
-            ("Per testata scatolata", 51)
+            ("Per testata scatolata", 51),
+            ("Con omega di rinforzo", 52)
         ]
     },
     "Fianco": {
@@ -853,6 +854,7 @@ DATABASE_PILLS = {
     "Con collegamento superiore": ("CON COLL SUP", "CON COLLEGAMENTO SUPERIORE"),
     "Con compensazioni removibili": ("CON COMP REM", "CON COMPENSAZIONI REMOVIBILI"),
     "Con componente saldato": ("SALD", "CON COMPONENTE SALDATO"),
+    "Con omega di rinforzo": ("+ OMEGA DI RINF", "CON OMEGA DI RINFORZO"),
     "Con finestra": ("CON FIN", "CON FINESTRA"),
     "Con foro serratura": ("CON FOR SERR", "CON FORO SERRATURA"),
     "Con guide RAM": ("+ G. RAM", "CON GUIDE RAM"),
