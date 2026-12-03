@@ -283,7 +283,8 @@ SALES_PART_ARTICOLI = {
         "pills_config": [
             ("Orientamento Destro / Sinistro (+)", 1),
             ("Per testata scatolata", 51),
-            ("Con omega di rinforzo", 52)
+            ("Con omega di rinforzo", 52),
+            ("Compatibilità piede di base (+)", 2)
         ]
     },
     "Fianco": {
