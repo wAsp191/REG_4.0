@@ -273,10 +273,16 @@ SALES_PART_ARTICOLI = {
         "output_tech": "FIANC",
         "output_comm": "FIANCATA LATERALE",
         "ha_finitura": True,
-        "ha_tipologia": False,
-        "tipologie_config": {},
+        "ha_tipologia": True,
+        "tipologie_config": {
+            "ESTERNA": ("EST", "ESTERNA"),
+            "INTERNA": ("INT", "INTERNA")
+        },
         "disabled_dims": ["Ø", "P"],
-        "pills_config": []
+        "pills_config": [
+            ("Orientamento Destro / Sinistro (+)", 1),
+            ("Per testata scatolata", 51)
+        ]
     },
     "Fianco": {
         "part_type": "SALES PART",
@@ -886,6 +892,7 @@ DATABASE_PILLS = {
     "Per ripiano in legno": ("X RIP LEGNO", "PER RIPIANO IN LEGNO"),
     "Per ripiano in vetro": ("X RIP VETR", "PER RIPIANO IN VETRO"),
     "Per tamponamento": ("X TAMP", "PER TAMPONAMENTO"),
+    "Per testata scatolata": ("X TEST SCAT", "PER TESTATA SCATOLATA"),
     "Piegato": ("PIEG", "PIEGATO"),
     "Piegata": ("PIEG", "PIEGATA"),
     "Portante": ("PORT", "PORTANTE"),
